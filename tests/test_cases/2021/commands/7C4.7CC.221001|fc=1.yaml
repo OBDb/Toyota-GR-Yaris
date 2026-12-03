@@ -1,0 +1,29 @@
+command_id: 7C4.7CC.221001|fc=1
+test_cases:
+- expected_values:
+    GRYARIS_CABIN_T_V2: 13.9
+  response: 7CC05621001056E
+- expected_values:
+    GRYARIS_CABIN_T_V2: 16.93
+  response: 7CC05621001069D
+- expected_values:
+    GRYARIS_CABIN_T_V2: 19.37
+  response: 7CC056210010791
+- expected_values:
+    GRYARIS_CABIN_T_V2: 19.83
+  response: 7CC0562100107BF
+- expected_values:
+    GRYARIS_CABIN_T_V2: 20.12
+  response: 7CC0562100107DC
+- expected_values:
+    GRYARIS_CABIN_T_V2: 23.67
+  response: 7CC05621001093F
+- expected_values:
+    GRYARIS_CABIN_T_V2: 23.69
+  response: 7CC056210010941
+- expected_values:
+    GRYARIS_CABIN_T_V2: 23.89
+  response: 7CC056210010955
+- expected_values:
+    GRYARIS_CABIN_T_V2: 24.27
+  response: 7CC05621001097B

@@ -1,0 +1,17 @@
+command_id: 7B3.7BB.221004
+test_cases:
+- expected_values:
+    GRYARIS_STEERING_ANGLE: 0
+  response: 7BB06621004000001
+- expected_values:
+    GRYARIS_STEERING_ANGLE: 1.5
+  response: 7BB066210040001FF
+- expected_values:
+    GRYARIS_STEERING_ANGLE: 3
+  response: 7BB06621004000200
+- expected_values:
+    GRYARIS_STEERING_ANGLE: -382.5
+  response: 7BB06621004FF01FD
+- expected_values:
+    GRYARIS_STEERING_ANGLE: -1.5
+  response: 7BB06621004FFFF03

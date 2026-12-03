@@ -1,0 +1,73 @@
+command_id: 750.758.221004|e=2A,ta=2A,fc=1
+test_cases:
+- expected_values:
+    GRYARIS_TT_FL: 23
+    GRYARIS_TT_FR: 23
+    GRYARIS_TT_RL: 23
+  response: |-
+    7582A10086210043F3F
+    7582A213F0000000000
+- expected_values:
+    GRYARIS_TT_FL: 24
+    GRYARIS_TT_FR: 24
+    GRYARIS_TT_RL: 24
+    GRYARIS_TT_RR: 24
+  response: |-
+    7582A10086210044040
+    7582A21404000000000
+- expected_values:
+    GRYARIS_TT_FL: 35
+    GRYARIS_TT_FR: 34
+    GRYARIS_TT_RL: 32
+    GRYARIS_TT_RR: 33
+  response: |-
+    7582A10086210044B4A
+    7582A21484900000000
+- expected_values:
+    GRYARIS_TT_FL: 37
+    GRYARIS_TT_FR: 36
+    GRYARIS_TT_RL: 33
+    GRYARIS_TT_RR: 34
+  response: |-
+    7582A10086210044D4C
+    7582A21494A00000000
+- expected_values:
+    GRYARIS_TT_FL: 37
+    GRYARIS_TT_FR: 36
+    GRYARIS_TT_RL: 34
+    GRYARIS_TT_RR: 36
+  response: |-
+    7582A10086210044D4C
+    7582A214A4C00000000
+- expected_values:
+    GRYARIS_TT_FL: 37
+    GRYARIS_TT_FR: 36
+    GRYARIS_TT_RL: 35
+    GRYARIS_TT_RR: 37
+  response: |-
+    7582A10086210044D4C
+    7582A214B4D00000000
+- expected_values:
+    GRYARIS_TT_FL: 38
+    GRYARIS_TT_FR: 37
+    GRYARIS_TT_RL: 35
+    GRYARIS_TT_RR: 38
+  response: |-
+    7582A10086210044E4D
+    7582A214B4E00000000
+- expected_values:
+    GRYARIS_TT_FL: 43
+    GRYARIS_TT_FR: 45
+    GRYARIS_TT_RL: 41
+    GRYARIS_TT_RR: 40
+  response: |-
+    7582A10086210045355
+    7582A21515000000000
+- expected_values:
+    GRYARIS_TT_FL: 44
+    GRYARIS_TT_FR: 45
+    GRYARIS_TT_RL: 41
+    GRYARIS_TT_RR: 41
+  response: |-
+    7582A10086210045455
+    7582A21515100000000

@@ -1,0 +1,23 @@
+command_id: 7B1.7B9.220103
+test_cases:
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B90762010301011583
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B907620103010115F7
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B9076201030101161B
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B9076201030101164F
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B90762010301011655
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B90762010301011656
+- expected_values:
+    GRYARIS_TOT_DIST: 150
+  response: 7B9076201030101165C

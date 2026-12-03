@@ -1,0 +1,10 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 10146
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 70807620103010027A2
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 10179
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 70807620103010027C3

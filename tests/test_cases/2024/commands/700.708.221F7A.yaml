@@ -1,0 +1,27 @@
+command_id: 700.708.221F7A
+test_cases:
+- expected_values:
+    GRYARIS_DPF_DIFF_P: 1.01
+  response: |-
+    708100A621F7A010065
+    7082100000000000000
+- expected_values:
+    GRYARIS_DPF_DIFF_P: 1.45
+  response: |-
+    708100A621F7A010091
+    7082100000000000000
+- expected_values:
+    GRYARIS_DPF_DIFF_P: 1.95
+  response: |-
+    708100A621F7A0100C3
+    7082100000000000000
+- expected_values:
+    GRYARIS_DPF_DIFF_P: -2.73
+  response: |-
+    708100A621F7A01FEEF
+    7082100000000000000
+- expected_values:
+    GRYARIS_DPF_DIFF_P: -0.89
+  response: |-
+    708100A621F7A01FFA7
+    7082100000000000000

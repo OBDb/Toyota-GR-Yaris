@@ -1,0 +1,10 @@
+command_id: 700.708.221041
+test_cases:
+- expected_values:
+    GRYARIS_ECT_IGN: 13.75
+    GRYARIS_ECT_INIT: 13.75
+  response: '708056210415656'
+- expected_values:
+    GRYARIS_ECT_IGN: 99.375
+    GRYARIS_ECT_INIT: 98.125
+  response: 70805621041DFDD

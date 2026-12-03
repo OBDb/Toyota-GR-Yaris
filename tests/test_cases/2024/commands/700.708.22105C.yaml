@@ -1,0 +1,6 @@
+command_id: 700.708.22105C
+test_cases:
+- expected_values:
+    GRYARIS_KNOCK_CORRECT_LEARNED_VALUE: 24.125
+    GRYARIS_KNOCK_FEEDBACK_VALUE: -3
+  response: 7080762105C83047FA0

@@ -1,0 +1,14 @@
+command_id: 700.708.2210CD
+test_cases:
+- expected_values:
+    GRYARIS_LFP: 368.9
+  response: 708056210CD8E69
+- expected_values:
+    GRYARIS_LFP: 512.1
+  response: 708056210CD9401
+- expected_values:
+    GRYARIS_LFP: 537.1
+  response: 708056210CD94FB
+- expected_values:
+    GRYARIS_LFP: 610.7
+  response: 708056210CD97DB

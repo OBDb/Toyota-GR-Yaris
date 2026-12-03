@@ -1,0 +1,8 @@
+command_id: 700.708.2215F8
+test_cases:
+- expected_values:
+    GRYARIS_BAT_T_700: 20.6
+  response: 708056215F8025E
+- expected_values:
+    GRYARIS_BAT_T_700: 20.7
+  response: 708056215F8025F

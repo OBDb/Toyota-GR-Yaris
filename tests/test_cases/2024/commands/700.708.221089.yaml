@@ -1,0 +1,8 @@
+command_id: 700.708.221089
+test_cases:
+- expected_values:
+    GRYARIS_EXHAUST_VVT_HOLD_LEARN_B1: 55.86457
+  response: 7080562108923C3
+- expected_values:
+    GRYARIS_EXHAUST_VVT_HOLD_LEARN_B1: 59.01935
+  response: 7080562108925C8

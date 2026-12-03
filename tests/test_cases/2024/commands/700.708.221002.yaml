@@ -1,0 +1,17 @@
+command_id: 700.708.221002
+test_cases:
+- expected_values:
+    GRYARIS_12V_V: 14.29196
+  response: 708056210022DBC
+- expected_values:
+    GRYARIS_12V_V: 14.33102
+  response: 708056210022DDC
+- expected_values:
+    GRYARIS_12V_V: 14.3359
+  response: 708056210022DE0
+- expected_values:
+    GRYARIS_12V_V: 14.38961
+  response: 708056210022E0C
+- expected_values:
+    GRYARIS_12V_V: 14.40914
+  response: 708056210022E1C

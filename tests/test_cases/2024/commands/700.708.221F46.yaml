@@ -1,0 +1,8 @@
+command_id: 700.708.221F46
+test_cases:
+- expected_values:
+    GRYARIS_AMBIENT_T: 38
+  response: 70804621F464E
+- expected_values:
+    GRYARIS_AMBIENT_T: 51
+  response: 70804621F465B

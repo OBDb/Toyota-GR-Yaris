@@ -1,0 +1,14 @@
+command_id: 700.708.221F3C
+test_cases:
+- expected_values:
+    GRYARIS_CAT_T_11: 168.8
+  response: 70805621F3C0828
+- expected_values:
+    GRYARIS_CAT_T_11: 267.3
+  response: 70805621F3C0C01
+- expected_values:
+    GRYARIS_CAT_T_11: 446.1
+  response: 70805621F3C12FD
+- expected_values:
+    GRYARIS_CAT_T_11: 818.4
+  response: 70805621F3C2188

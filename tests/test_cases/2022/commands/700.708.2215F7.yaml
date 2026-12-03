@@ -1,0 +1,11 @@
+command_id: 700.708.2215F7
+test_cases:
+- expected_values:
+    GRYARIS_BAT_CURRENT_700: -4.72693
+  response: 708056215F77B35
+- expected_values:
+    GRYARIS_BAT_CURRENT_700: -0.21588
+  response: 708056215F77FD4
+- expected_values:
+    GRYARIS_BAT_CURRENT_700: 2.20171
+  response: 708056215F7824E

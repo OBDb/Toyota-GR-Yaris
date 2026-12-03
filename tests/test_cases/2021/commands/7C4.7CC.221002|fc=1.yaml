@@ -1,0 +1,29 @@
+command_id: 7C4.7CC.221002|fc=1
+test_cases:
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 14.19
+  response: 7CC05621002058B
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 16.32
+  response: 7CC056210020660
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 18.76
+  response: 7CC056210020754
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 18.96
+  response: 7CC056210020768
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 19.26
+  response: 7CC056210020786
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 19.47
+  response: 7CC05621002079B
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 19.66
+  response: 7CC0562100207AE
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 19.77
+  response: 7CC0562100207B9
+- expected_values:
+    GRYARIS_AAT_7C4_V2: 20.08
+  response: 7CC0562100207D8

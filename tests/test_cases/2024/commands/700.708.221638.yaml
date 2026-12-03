@@ -1,0 +1,11 @@
+command_id: 700.708.221638
+test_cases:
+- expected_values:
+    GRYARIS_ATF_TEMP: 62
+  response: '708056216386680'
+- expected_values:
+    GRYARIS_ATF_TEMP: 65
+  response: 7080562163869A0
+- expected_values:
+    GRYARIS_ATF_TEMP: 66
+  response: 708056216386A40

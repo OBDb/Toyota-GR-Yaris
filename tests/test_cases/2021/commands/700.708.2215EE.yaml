@@ -1,0 +1,11 @@
+command_id: 700.708.2215EE
+test_cases:
+- expected_values:
+    GRYARIS_V_BATSENS: 12.13123
+  response: 708056215EE26D2
+- expected_values:
+    GRYARIS_V_BATSENS: 14.04527
+  response: 708056215EE2CF2
+- expected_values:
+    GRYARIS_V_BATSENS: 14.0648
+  response: 708056215EE2D02
