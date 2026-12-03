@@ -1,0 +1,20 @@
+command_id: 700.708.221018
+test_cases:
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 4.211
+  response: '708056210181073'
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 4.24
+  response: '708056210181090'
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 4.295
+  response: 7080562101810C7
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 4.31
+  response: 7080562101810D6
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 4.57
+  response: 7080562101811DA
+- expected_values:
+    GRYARIS_INJECTOR_PORT: 5.11
+  response: 7080562101813F6

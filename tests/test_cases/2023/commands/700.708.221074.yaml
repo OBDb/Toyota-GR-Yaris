@@ -1,0 +1,11 @@
+command_id: 700.708.221074
+test_cases:
+- expected_values:
+    GRYARIS_EOP: 0
+  response: '708056210740000'
+- expected_values:
+    GRYARIS_EOP: 399.84375
+  response: 7080562107413FE
+- expected_values:
+    GRYARIS_EOP: 401.25
+  response: '708056210741410'

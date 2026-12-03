@@ -1,0 +1,17 @@
+command_id: 700.708.221017
+test_cases:
+- expected_values:
+    GRYARIS_INJ_VOL: 1.23562
+  response: 708056210170F72
+- expected_values:
+    GRYARIS_INJ_VOL: 1.25156
+  response: 708056210170FA5
+- expected_values:
+    GRYARIS_INJ_VOL: 1.25281
+  response: 708056210170FA9
+- expected_values:
+    GRYARIS_INJ_VOL: 1.28188
+  response: '708056210171006'
+- expected_values:
+    GRYARIS_INJ_VOL: 1.35406
+  response: 7080562101710ED

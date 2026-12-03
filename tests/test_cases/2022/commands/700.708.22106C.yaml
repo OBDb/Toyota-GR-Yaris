@@ -1,0 +1,14 @@
+command_id: 700.708.22106C
+test_cases:
+- expected_values:
+    GRYARIS_DIST_SINCE_BAT_DISC: 11515
+  response: 7080562106C2CFB
+- expected_values:
+    GRYARIS_DIST_SINCE_BAT_DISC: 11519
+  response: 7080562106C2CFF
+- expected_values:
+    GRYARIS_DIST_SINCE_BAT_DISC: 11520
+  response: 7080562106C2D00
+- expected_values:
+    GRYARIS_DIST_SINCE_BAT_DISC: 15495
+  response: 7080562106C3C87

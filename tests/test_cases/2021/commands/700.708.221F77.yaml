@@ -1,0 +1,20 @@
+command_id: 700.708.221F77
+test_cases:
+- expected_values:
+    GRYARIS_IAT_B1S1: 13
+    GRYARIS_IAT_B1S2: 13
+  response: |-
+    7081008621F77033535
+    7082100000000000000
+- expected_values:
+    GRYARIS_IAT_B1S1: 24
+    GRYARIS_IAT_B1S2: 30
+  response: |-
+    7081008621F77034046
+    7082100000000000000
+- expected_values:
+    GRYARIS_IAT_B1S1: 26
+    GRYARIS_IAT_B1S2: 28
+  response: |-
+    7081008621F77034244
+    7082100000000000000

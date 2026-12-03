@@ -1,0 +1,14 @@
+command_id: 7B1.7B9.221009
+test_cases:
+- expected_values:
+    GRYARIS_REAL_ENG_TQ: 2.34375
+    GRYARIS_STEER_ANG: 1.5
+  response: |-
+    7B9100D621009FF0080
+    7B92100004B800F0001
+- expected_values:
+    GRYARIS_REAL_ENG_TQ: 57.625
+    GRYARIS_STEER_ANG: -3
+  response: |-
+    7B9100D621009FF0080
+    7B9212F07347FE2FFFE

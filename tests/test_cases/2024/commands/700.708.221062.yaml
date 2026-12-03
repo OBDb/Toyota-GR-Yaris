@@ -1,0 +1,17 @@
+command_id: 700.708.221062
+test_cases:
+- expected_values:
+    GRYARIS_EXHAUST_VVT_OCV_CONTROL_DUTY: 28.97383
+  response: 70805621062128B
+- expected_values:
+    GRYARIS_EXHAUST_VVT_OCV_CONTROL_DUTY: 29.99924
+  response: '708056210621333'
+- expected_values:
+    GRYARIS_EXHAUST_VVT_OCV_CONTROL_DUTY: 30.01755
+  response: '708056210621336'
+- expected_values:
+    GRYARIS_EXHAUST_VVT_OCV_CONTROL_DUTY: 30.06027
+  response: 70805621062133D
+- expected_values:
+    GRYARIS_EXHAUST_VVT_OCV_CONTROL_DUTY: 30.09079
+  response: '708056210621342'

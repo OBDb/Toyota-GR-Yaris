@@ -1,0 +1,20 @@
+command_id: 700.708.22106A
+test_cases:
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 264.81707
+  response: 7080562106A10F7
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 298.84146
+  response: 7080562106A1325
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 298.96341
+  response: 7080562106A1327
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 300.30488
+  response: 7080562106A133D
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 301.64634
+  response: 7080562106A1353
+- expected_values:
+    GRYARIS_FUEL_PUMP_DUTY_RATIO: 301.95122
+  response: 7080562106A1358

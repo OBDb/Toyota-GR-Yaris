@@ -1,0 +1,42 @@
+command_id: 700.708.220103
+test_cases:
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71043
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: '7080762010301011583'
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71139
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: '70807620103010115E3'
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71159
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 70807620103010115F7
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71195
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 708076201030101161B
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71238
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: '7080762010301011646'
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71243
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 708076201030101164B
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71247
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 708076201030101164F
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71253
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: '7080762010301011655'
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71254
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: '7080762010301011656'
+- expected_values:
+    GRYARIS_ENG_ODO_RAW: 71260
+    GRYARIS_ENG_ODO_UNIT: KM
+  response: 708076201030101165C

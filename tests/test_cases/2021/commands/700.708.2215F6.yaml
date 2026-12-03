@@ -1,0 +1,52 @@
+command_id: 700.708.2215F6
+test_cases:
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 7.5
+  response: |-
+    70810096215F600004B
+    7082100003D00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 8.3
+  response: |-
+    70810096215F6000053
+    7082100023A00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 8.5
+  response: |-
+    70810096215F6000055
+    7082100003B00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 8.6
+  response: |-
+    70810096215F6000056
+    7082100C73E00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9
+  response: |-
+    70810096215F600005A
+    7082100023F00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9.1
+  response: |-
+    70810096215F600005B
+    7082100003A00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9.1
+  response: |-
+    70810096215F600005B
+    7082100003C00000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9.2
+  response: |-
+    70810096215F600005C
+    7082100294000000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9.3
+  response: |-
+    70810096215F600005D
+    7082100004200000000
+- expected_values:
+    GRYARIS_INITIAL_ENG_BAT_V_LO: 9.5
+  response: |-
+    70810096215F600005F
+    7082100004200000000

@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Toyota_GR_Yaris"
+
+generations:
+  - name: "First Generation (GXPA16)"
+    start_year: 2020
+    end_year: null
+    description: "Three-door all-wheel-drive hot hatch on a GA-B and GA-C hybrid platform with the 1.6 L G16E-GTS turbocharged three-cylinder, shared with the GR Corolla."

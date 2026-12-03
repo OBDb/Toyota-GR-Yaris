@@ -1,0 +1,8 @@
+command_id: 7C0.7C8.221021
+test_cases:
+- expected_values:
+    GRYARIS_BATTERY_VOLTAGE: 11.9
+  response: 7C80462102177
+- expected_values:
+    GRYARIS_BATTERY_VOLTAGE: 14.9
+  response: 7C80462102195

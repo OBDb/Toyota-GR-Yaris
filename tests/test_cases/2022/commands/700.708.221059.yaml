@@ -1,0 +1,32 @@
+command_id: 700.708.221059
+test_cases:
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 0.00024
+  response: |-
+    708100A621059295129
+    7082151000000000000
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 0.00024
+  response: |-
+    708100A62105929512C
+    7082152000000000000
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 4.92982
+  response: |-
+    708100A621059305829
+    708215202CF00000000
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 21.83123
+  response: |-
+    708100A621059487029
+    70821510FF500000000
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 42.25376
+  response: |-
+    708100A621059658E29
+    7082152201700000000
+- expected_values:
+    GRYARIS_ACCEL_PEDAL: 57.74672
+  response: |-
+    708100A6210597BA429
+    70821522C2800000000

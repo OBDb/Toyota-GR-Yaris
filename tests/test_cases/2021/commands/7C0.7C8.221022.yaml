@@ -1,0 +1,14 @@
+command_id: 7C0.7C8.221022
+test_cases:
+- expected_values:
+    GRYARIS_FUEL_LEVEL_7C0_1022: 3.07
+  response: 7C8056210220133
+- expected_values:
+    GRYARIS_FUEL_LEVEL_7C0_1022: 7.66
+  response: 7C80562102202FE
+- expected_values:
+    GRYARIS_FUEL_LEVEL_7C0_1022: 12.81
+  response: 7C8056210220501
+- expected_values:
+    GRYARIS_FUEL_LEVEL_7C0_1022: 20.83
+  response: 7C8056210220823

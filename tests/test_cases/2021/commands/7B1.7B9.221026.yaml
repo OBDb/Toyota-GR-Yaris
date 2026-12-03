@@ -1,0 +1,14 @@
+command_id: 7B1.7B9.221026
+test_cases:
+- expected_values:
+    GRYARIS_COUPLING_TEMP: 15.13281
+  response: 7B9056210260791
+- expected_values:
+    GRYARIS_COUPLING_TEMP: 20
+  response: 7B9056210260A00
+- expected_values:
+    GRYARIS_COUPLING_TEMP: 27.97656
+  response: 7B9056210260DFD
+- expected_values:
+    GRYARIS_COUPLING_TEMP: 38.03125
+  response: 7B9056210261304

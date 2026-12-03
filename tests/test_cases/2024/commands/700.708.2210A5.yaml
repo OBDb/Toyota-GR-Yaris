@@ -1,0 +1,32 @@
+command_id: 700.708.2210A5
+test_cases:
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A5000012
+    7082100590000000000
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500001C
+    70821006A0000000000
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500003A
+    70821005E0000000000
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A500003B
+    70821005F0000000000
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A50000C9
+    70821005E0000000000
+- expected_values:
+    GRYARIS_MISFIRE_CNT: 0
+  response: |-
+    70810086210A50000D0
+    70821006A0000000000

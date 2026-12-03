@@ -1,0 +1,8 @@
+command_id: 700.708.22108D
+test_cases:
+- expected_values:
+    GRYARIS_INTAKE_VVT_OVER_RET_LEARN_B1: 30.65429
+  response: 7080562108D0C43
+- expected_values:
+    GRYARIS_INTAKE_VVT_OVER_RET_LEARN_B1: 31.57225
+  response: 7080562108D0CA1
